@@ -47,6 +47,7 @@ ADD_LUCI_APP=true       # qwe-qaq/luci-app 仓库（monorepo）
                         #   └─ luci-app-fttr-bootsel 开机选 FTTR 开/关（系统 → fttr状态）
                         #      ★仅 h3c_hm2004-du 的 config =y：改写 U-Boot env 切 FIT 配置
 ADD_XXEASYMESH=false   # XxEasyMesh：已关闭，全系改用 ZMesh（见下方 ADD_ZMESH）
+ADD_NIKKI=true         # nikki：Mihomo TUN 透明代理 + LuCI（feed 直装）
                         #   源本是本仓库 packages/xxeasymesh 与 packages/luci-app-xxeasymesh
                         #   （不走 git clone：上游只发 tar.gz，没有源码仓）
                         #   ⚠ 与 ZMesh 同为 Mesh 控制面，同时开会争抢 hostapd / UCI wireless；
